@@ -124,3 +124,35 @@ h2:hover a.anchor {
 .toc .selected {
   color: white;
 }
+
+/* Release series tables on the front page */
+.doc table {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  margin: 0.5em 0 1.5em;
+}
+
+.doc th, .doc td {
+  padding: 0.5em 0.8em;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.doc th {
+  font-weight: 600;
+  color: #555;
+  border-bottom: 2px solid #bbb;
+}
+
+.doc th:first-child, .doc td:first-child {
+  width: 34%;
+}
+
+.doc td:first-child {
+  font-weight: 600;
+}
+
+.doc tbody tr:hover {
+  background: #f6f9fc;
+}
