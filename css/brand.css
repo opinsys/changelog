@@ -1,0 +1,81 @@
+/*
+ * Opinsys brand layer on top of the Opinsys Design System.
+ *
+ * The design system ships a generic violet-blue palette and Roboto. The
+ * Opinsys graphic guidelines (Oct 2025) specify:
+ *
+ *   main colours   Pms 3561 (green), Pms 7708 (blue), Pms Cool Gray 8, white
+ *   typography     Poppins
+ *
+ * This file maps those onto the design system's `--os-*` tokens so that every
+ * design system component picks them up. Only tokens are overridden here, no
+ * component is restyled. Dark-mode values come from the design system itself
+ * (`html:not([data-theme=light])` wins over the plain `html` selector below).
+ */
+
+/* Poppins, self-hosted (SIL OFL 1.1). Latin + Latin Extended subset. */
+@font-face {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/poppins-regular.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("../fonts/poppins-medium.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("../fonts/poppins-semibold.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/poppins-bold.woff2") format("woff2");
+}
+
+html {
+    /* Brand colours, sampled from the guidelines' colour page */
+    --brand-green: #80cc28;  /* Pms 3561 */
+    --brand-blue: #085174;   /* Pms 7708 */
+    --brand-gray: #868a93;   /* Pms Cool Gray 8 */
+
+    /* Greys: Cool Gray 8 hue, replaces the design system's violet-tinted grey */
+    --os-grey-hs: 222, 6%;
+
+    /* Primary = Pms 7708. The 500 step is the brand blue itself, since 500 is
+       the design system's primary button background. */
+    --os-primary-hs: 200, 87%;
+    --os-color-primary-100: hsl(var(--os-primary-hs), 97%);
+    --os-color-primary-200: hsl(var(--os-primary-hs), 92%);
+    --os-color-primary-300: hsl(var(--os-primary-hs), 80%);
+    --os-color-primary-400: hsl(var(--os-primary-hs), 48%);
+    --os-color-primary-500: var(--brand-blue);
+    --os-color-primary-600: hsl(var(--os-primary-hs), 21%);
+    --os-color-primary-700: hsl(var(--os-primary-hs), 17%);
+    --os-color-primary-800: hsl(var(--os-primary-hs), 14%);
+    --os-color-primary-900: hsl(var(--os-primary-hs), 11%);
+    --os-text-primary-color: var(--brand-blue);
+
+    /* Accent = Pms 3561 */
+    --os-accent-hs: 90, 66%;
+}
+
+/* The design system declares its font tokens on :root, which is more specific
+   than html, so these have to use :root as well. */
+:root {
+    --os-font-family: "Poppins", "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    --os-heading-font-family: var(--os-font-family);
+}

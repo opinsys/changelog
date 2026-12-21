@@ -2,16 +2,25 @@
 <html lang="fi">
     <head>
         <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Muutokset Opinsys-järjestelmässä</title>
-        <link rel="stylesheet" type="text/css" href="../css/theme.css">
-        <link rel="stylesheet" type="text/css" href="../css/style.css?v=3">
+        <link rel="stylesheet" type="text/css" href="../css/design-system.min.css">
+        <link rel="stylesheet" type="text/css" href="../css/brand.css">
+        <link rel="stylesheet" type="text/css" href="../css/style.css?v=4">
     </head>
     <body>
-        <div class="login main">
-            <nav class="lang-switch" aria-label="Language"><strong lang="fi" aria-current="page">Suomi</strong> | <a href="../sv/" lang="sv" hreflang="sv">Svenska</a> | <a href="../" lang="en" hreflang="en">English</a> | <a href="../de/" lang="de" hreflang="de">Deutsch</a></nav>
-            <a href="http://opinsys.fi" target="_blank">
-                <img src="../opinsys_logo.png" alt="Opinsys Oy">
-            </a>
+        <header class="site-header">
+            <div class="site-header__inner">
+                <a href="http://opinsys.fi" target="_blank" rel="noopener">
+                    <picture>
+                        <source srcset="../img/opinsys-logo-negative.svg" media="(prefers-color-scheme: dark)">
+                        <img src="../img/opinsys-logo.svg" alt="Opinsys Oy">
+                    </picture>
+                </a>
+                <nav class="lang-switch" aria-label="Language"><strong lang="fi" aria-current="page">Suomi</strong> | <a href="../sv/" lang="sv" hreflang="sv">Svenska</a> | <a href="../" lang="en" hreflang="en">English</a> | <a href="../de/" lang="de" hreflang="de">Deutsch</a></nav>
+            </div>
+        </header>
+        <div class="main">
             <div class="doc">
             <h1>Opinsys-järjestelmän versiot ja muutokset</h1>
             <p>Alla on lueteltu Opinsys OS -käyttöjärjestelmän julkaisusarjat ja niiden muutoslokit. Valitse tarvitsemasi image-sarja ja kieli. Viiva (–) tarkoittaa, ettei muutosloki ole saatavilla kyseisellä kielellä.</p>
