@@ -156,3 +156,18 @@ h2:hover a.anchor {
 .doc tbody tr:hover {
   background: #f6f9fc;
 }
+
+/* Language selector on the front pages */
+.lang-switch {
+  text-align: right;
+  font-size: 0.85em;
+  margin: 0 0 0.5em;
+}
+
+.toc:empty {
+  display: none;
+}
+
+.lang-switch strong {
+  font-weight: 700;
+}
